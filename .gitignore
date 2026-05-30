@@ -1,0 +1,17 @@
+
+.env
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Rider / VS
+.idea/
+.vscode/

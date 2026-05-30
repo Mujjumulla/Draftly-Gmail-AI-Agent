@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Draftly.API/Draftly.API.csproj" />
+    <Project Path="src/Draftly.Application/Draftly.Application.csproj" />
+    <Project Path="src/Draftly.Core/Draftly.Core.csproj" />
+    <Project Path="src/Draftly.Infrastructure/Draftly.Infrastructure.csproj" />
+  </Folder>
+</Solution>
